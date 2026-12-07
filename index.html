@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Visit the ReddyJet website.">
-  <title>ReddyJet</title>
+  <meta name="description" content="ReddyJet invitation.">
+  <title>ReddyJet Invitation</title>
   <!-- Meta Pixel Code -->
   <script>
   !function(f,b,e,v,n,t,s)
@@ -24,64 +24,77 @@
     body {
       margin: 0;
       min-height: 100svh;
-      background: #110e12;
-      color: #fff4ed;
+      display: grid;
+      place-items: center;
+      padding: 1rem;
+      color: #eef6ff;
+      background: radial-gradient(ellipse at 50% 0%, #143d66, #081725 65%);
       font-family: system-ui, sans-serif;
     }
     main {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      align-items: center;
-      max-width: 90rem;
-      min-height: 100svh;
-      margin: auto;
-      padding: clamp(1.5rem, 6vw, 6rem);
-      gap: clamp(2rem, 5vw, 5rem);
+      width: min(100%, 30rem);
+      overflow: hidden;
+      border: 1px solid #375875;
+      border-radius: 1.75rem;
+      background: #0d2033;
+      box-shadow: 0 24px 70px #030b1499;
+      text-align: center;
     }
-    h1 {
-      margin: 0;
-      font-size: clamp(3.5rem, 8.5vw, 8rem);
-      line-height: .95;
-      letter-spacing: -.085em;
-    }
-    h1 span { color: #ff7859; }
     .art {
+      height: 13rem;
       display: grid;
       place-items: center;
-      min-height: clamp(15rem, 39vw, 36rem);
-      overflow: hidden;
-      border: 1px solid #733b3c;
-      border-radius: 1.25rem;
       background:
-        repeating-radial-gradient(ellipse at center, transparent 0 30px, #ffa78330 31px 32px, transparent 33px 46px),
-        radial-gradient(ellipse at 53% 46%, #b63c32, #31151f 72%);
+        repeating-radial-gradient(circle at center, transparent 0 28px, #83d8ff24 29px 30px, transparent 31px 46px),
+        radial-gradient(ellipse at center, #2075a7, #102b48 75%);
     }
-    .art span {
-      padding: .25em .42em;
-      transform: rotate(-12deg);
-      border: 1px solid #ffb396;
-      border-radius: .28em;
-      background: linear-gradient(150deg, #ffac8b, #fa664d 70%);
-      color: #2a1119;
-      box-shadow: .07em .09em 0 #77292b, .13em .22em .6em #1d0a14a0;
-      font-size: clamp(3.75rem, 9vw, 9rem);
-      font-weight: 900;
-      letter-spacing: -.095em;
+    .emblem {
+      display: grid;
+      place-items: center;
+      width: 5.5rem;
+      height: 5.5rem;
+      border-radius: 50%;
+      font-size: 2.75rem;
       line-height: 1;
+      color: #fff;
+      background: linear-gradient(145deg, #45ccff, #147bb8);
+      box-shadow: 0 10px 32px #03112180, inset 0 1px 1px #ffffff80;
     }
-    @media (max-width: 44rem) {
-      main { grid-template-columns: 1fr; align-content: center; }
+    .content { padding: 2rem clamp(1rem, 6vw, 2.5rem) 2.5rem; }
+    h1 {
+      margin: 0;
+      font-size: clamp(2.3rem, 9vw, 3.75rem);
+      line-height: 1;
+      letter-spacing: -.065em;
     }
+    p { margin: 1rem 0 1.75rem; color: #bbd0e4; line-height: 1.55; }
+    button {
+      width: 100%;
+      border: 0;
+      font: inherit;
+      display: block;
+      padding: .95rem 1.25rem;
+      border-radius: .85rem;
+      color: #082036;
+      background: #67d1ff;
+      font-weight: 750;
+    }
+    button:disabled { cursor: not-allowed; }
   </style>
 </head>
 <body>
+  <!-- Meta Pixel fallback for browsers with JavaScript disabled -->
   <noscript><img height="1" width="1" style="display:none" alt=""
     src="https://www.facebook.com/tr?id=1840663517025307&amp;ev=PageView&amp;noscript=1"></noscript>
   <main>
-    <div>
-      <h1>Reddy<span>Jet</span></h1>
+    <div class="art" aria-hidden="true">
+      <span class="emblem">✈︎</span>
     </div>
-    <div class="art" aria-hidden="true"><span>RJ</span></div>
+    <div class="content">
+      <h1>You’re invited</h1>
+      <p>The ReddyJet invite link is currently unavailable.</p>
+      <button type="button" disabled>Join on Telegram</button>
+    </div>
   </main>
 </body>
 </html>
