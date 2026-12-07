@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Visit the ReddyJet website.">
+  <title>ReddyJet</title>
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1840663517025307');
+  fbq('track', 'PageView');
+  </script>
+  <!-- End Meta Pixel Code -->
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100svh;
+      background: #110e12;
+      color: #fff4ed;
+      font-family: system-ui, sans-serif;
+    }
+    main {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      max-width: 90rem;
+      min-height: 100svh;
+      margin: auto;
+      padding: clamp(1.5rem, 6vw, 6rem);
+      gap: clamp(2rem, 5vw, 5rem);
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(3.5rem, 8.5vw, 8rem);
+      line-height: .95;
+      letter-spacing: -.085em;
+    }
+    h1 span { color: #ff7859; }
+    p {
+      margin: 1.5rem 0 2rem;
+      color: #ddc6be;
+      font-size: 1.125rem;
+      line-height: 1.5;
+    }
+    a {
+      display: inline-block;
+      padding: 1rem 1.45rem;
+      border-radius: .5rem;
+      background: #ff7859;
+      color: #201013;
+      font-weight: 750;
+      text-decoration: none;
+    }
+    a:hover { background: #ffab96; }
+    a:focus-visible { outline: 3px solid #fff4ed; outline-offset: 5px; }
+    .art {
+      display: grid;
+      place-items: center;
+      min-height: clamp(15rem, 39vw, 36rem);
+      overflow: hidden;
+      border: 1px solid #733b3c;
+      border-radius: 1.25rem;
+      background:
+        repeating-radial-gradient(ellipse at center, transparent 0 30px, #ffa78330 31px 32px, transparent 33px 46px),
+        radial-gradient(ellipse at 53% 46%, #b63c32, #31151f 72%);
+    }
+    .art span {
+      padding: .25em .42em;
+      transform: rotate(-12deg);
+      border: 1px solid #ffb396;
+      border-radius: .28em;
+      background: linear-gradient(150deg, #ffac8b, #fa664d 70%);
+      color: #2a1119;
+      box-shadow: .07em .09em 0 #77292b, .13em .22em .6em #1d0a14a0;
+      font-size: clamp(3.75rem, 9vw, 9rem);
+      font-weight: 900;
+      letter-spacing: -.095em;
+      line-height: 1;
+    }
+    @media (max-width: 44rem) {
+      main { grid-template-columns: 1fr; align-content: center; }
+      a { display: block; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <noscript><img height="1" width="1" style="display:none" alt=""
+    src="https://www.facebook.com/tr?id=1840663517025307&amp;ev=PageView&amp;noscript=1"></noscript>
+  <main>
+    <div>
+      <h1>Reddy<span>Jet</span></h1>
+      <p>Continue to the ReddyJet website.</p>
+      <a href="https://www.reddyjet.com/">Visit ReddyJet</a>
+    </div>
+    <div class="art" aria-hidden="true"><span>RJ</span></div>
+  </main>
+</body>
+</html>
